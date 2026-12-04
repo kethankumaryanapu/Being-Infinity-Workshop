@@ -15,7 +15,8 @@
 }
 
 body {
-    background-color: rgba(154, 205, 210, 0.619);
+    background-color: rgb(197, 197, 197);
+    margin: 0px;
 }
 
 .card button {
@@ -26,4 +27,23 @@ body {
 
 .card button:hover {
     background-color: rgba(22, 156, 140, 0.642);
+}
+
+.navbar {
+    padding: 10px;
+    border-style: solid;
+    border-width: 2px;
+    text-align: center;
+    background-color: rgb(223, 166, 81);
+    margin-bottom: 20px;
+}
+
+.navbar a {
+    padding-right: 10px;
+    text-decoration: none;
+
+}
+
+.navbar a:hover {
+    background-color: bisque;
 }
